@@ -525,22 +525,14 @@
         color: inherit;
         border-radius: 1.25rem;
         border: 1px solid var(--border);
-        background: var(--glass);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
+        /* no backdrop-filter or transform: they flicker around the iframe on scroll */
+        background: rgba(7, 21, 32, 0.85);
         padding: 1.75rem;
-        transition:
-          border-color 0.3s,
-          transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        transition: border-color 0.3s;
       }
 
       .listen-card:hover {
         border-color: var(--border-hover);
-        transform: translateY(-2px);
-      }
-
-      .listen-card:active {
-        transform: translateY(0) scale(0.995);
       }
 
       .listen-card h2 {
